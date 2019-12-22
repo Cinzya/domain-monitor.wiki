@@ -17,6 +17,13 @@ Der **Operator ||** schaut sich die Ergebnisse von den jeweiligen **Argumenten**
 Hier wird mit const varA die **Konstante varA** deklariert.
 `(typeof a[key] === 'string')`
 Mit dem **typeof-Operator** wird ein String zurückgegeben, der den **Typ des Operanden** beschreibt.
-Das ist in desem Fall auf **a[key]** bezogen. a steht für das Objekt, und [key] für das Attribut "key" des Objekts.
-Mit typeof a[key] wird zurückgegeben, **welcher Typ das Attribut "key" des Objekts a ist**.
+Das ist in desem Fall auf **a[key]** bezogen. a steht für das Objekt, und [key] für das Attribut des Objekts, nach dem wir die Objekte des Arrays vergleichen bzw. sortieren wollen.
+Mit typeof a[key] wird zurückgegeben, **welcher Typ das Attribut, das wir mit key auswählen können, des Objekts a ist**.
 Mit **===** wird das **Ergebnis von typeof a[key] mit 'string' verglichen**, es wird also geprüft, ob es sich um ein Attribut vom Typ 'string' handelt.
+
+` ? a[key].toUpperCase() : a[key];`
+? if, : else bezieht sich auf die vorherige Zeile, also ob es sich bei dem zu überprüfenden Attribut um einen String-Typen handelt.
+Wenn dem so ist, dann wird **a[key].toUpperCase()** ausgeführt: Der String von a[key], also das Attirbut, nach dem wir sortieren, wird durch .toUpperCase in Großbuchstaben ausgegeben. 
+Wenn es sich nicht um einen String Typen handelt, wird nichts mit dem Attribut gemacht.
+Die Konstante varA ist somit entweder der String in Großbuchstaben, oder, wenn es sich beispielsweise nur um Zahlen handelt, der Inhalt des Attributs.
+Selbiges wird für ein anderes Objekt, das b heißt, gemacht: `const varB = (typeof b[key] === 'string') ? b[key].toUpperCase() : b[key];`
