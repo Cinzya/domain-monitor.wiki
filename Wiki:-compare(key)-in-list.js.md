@@ -23,7 +23,7 @@ Mit **===** wird das **Ergebnis von typeof a[key] mit 'string' verglichen**, es 
 
 ` ? a[key].toUpperCase() : a[key];`
 ? if, : else bezieht sich auf die vorherige Zeile, also ob es sich bei dem zu überprüfenden Attribut um einen String-Typen handelt.
-Wenn dem so ist, dann wird **a[key].toUpperCase()** ausgeführt: Der String von a[key], also das Attirbut, nach dem wir sortieren, wird durch .toUpperCase in Großbuchstaben ausgegeben. 
+Wenn dem so ist, dann wird **a[key].toUpperCase()** ausgeführt: Der String von a[key], also das Attribut, nach dem wir sortieren, wird durch .toUpperCase in Großbuchstaben ausgegeben. 
 Wenn es sich nicht um einen String Typen handelt, wird nichts mit dem Attribut gemacht.
 Die Konstante varA ist somit entweder der String in Großbuchstaben, oder, wenn es sich beispielsweise nur um Zahlen handelt, der Inhalt des Attributs.
 Selbiges wird für ein anderes Objekt, das b heißt, gemacht: `const varB = (typeof b[key] === 'string') ? b[key].toUpperCase() : b[key];`
