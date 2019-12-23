@@ -14,6 +14,6 @@ Im Navigation-Component, der sich in navigation.js befindet, wird der Footer des
         );
     };
 
-Die Links zu Datenschutz und Impressum befinden sich in einer ungeordneten Liste (ul li) im Footer (footer). Nach der ungeordneten Liste erscheint ein div-Element der Klasse "clear" (div className="clear"), womit im CSS das float der ungeordneten Liste aufgehoben werden kann.
+Die Links zu Datenschutz und Impressum befinden sich in einer ungeordneten Liste _(ul li)_ im Footer _(footer)_. Nach der ungeordneten Liste erscheint ein div-Element der Klasse "clear" _(div className="clear")_, womit im CSS das float der ungeordneten Liste aufgehoben werden kann.
 
 
