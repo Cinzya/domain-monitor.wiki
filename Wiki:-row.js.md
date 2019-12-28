@@ -2,7 +2,7 @@ row.js ist dafür zuständig, eine einzelne Zeile der Tabelle anzuzeigen.
 
 `export const Row = (props) => (`
 mit export const Row wird Row für andere Components (hier List) importierbar gemacht, da Row ja exportiert wird. Das ist notwendig, damit die Components darauf zugreifen können.
-Row ist eine Funktion mit dem Parameter props. Mit props werden Daten/States aus anderen Components (List) an andere Components (Row) weitergegeben.
+Row ist eine Funktion mit dem Parameter props. Mit props werden Daten/States aus anderen Components (hier List) an andere Components (hier Row) weitergegeben.
 JSX-Attribute speichern die Namen für die zugehörigen Daten oder Funktionen, die von dem Row-Component bspw. aufgerufen werden sollen. Beim Domain Monitor passiert das in der renderTableData()-Funktion:
 
                 <Row
