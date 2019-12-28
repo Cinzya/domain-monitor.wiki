@@ -20,4 +20,4 @@ Zudem besitzt dieser Input Tag eine Variable namens "onChange". Dieser werden eb
 `<input type="submit" className="button" value="Hinzufügen"/>`
 Das Formular enthält ein zweites Input Tag, welches als Button definiert wird. Dieses wird durch eine Klasse mit **className="button"** gekennzeichnet, welche im index.css genauer definiert wird. Außerdem wird dem Tag mit **value="Hinzufügen"** der Wert "Hinzufügen" gegeben, und damit dem User mitgeteilt, was der Button macht.
 
-Zudem enthält InputField keine render Methode, da dieses Component in list.js gerendert wird. Es ist somit ein Child Component von list.js.
+InputField enthält keine render Methode, da dieses Component in list.js gerendert wird. Es ist somit ein Child Component von list.js.
