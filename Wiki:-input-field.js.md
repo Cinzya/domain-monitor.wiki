@@ -5,13 +5,13 @@ Hier wird mit **export const InputField** das Component InputField erstellt und 
 Durch die Zuweisung mit **= (props)** teilen wir InputField mit, dass Eigenschaften mit in dieses Component eingebunden werden sollen. 
 
 `<form className="domain-eingabe"`
-Innerhalb des Components wird ein Formular mit JSX Attributen erstellt. Diesem weisen wir die Klasse **className="domain-eingabe"** zu, um dieses in index.css genauer definieren zu können.
+Innerhalb des Components wird ein Formular mit JSX Tags erstellt. Diesem weisen wir die Klasse **className="domain-eingabe"** zu, um dieses in index.css genauer definieren zu können.
 
 `onSubmit={(event)=> {props.Submit(event)}}>`
 Das Formular enthält ein Event namens onSubmit, welches auf die Eigenschaften (props) des Submit events in list.js zugreift. Diese Eigenschaften werden durch **{props.Submit(event)}** angesprochen. Das Target hierfür ist das JSX Attribut "Submit" in list.js, welches den onSubmitHandler enthält.
 
 `<input type="text" id="eingabefeld" placeholder="Geben Sie hier Ihre Wunschdomain ein"`
-Das Formular beinhaltet zudem ein Input Tag, welches als Textfeld definiert wird. Dieser besitzt die ID **id="eingabefeld"**, welche in index.css genauer definiert wird und den Infotext **placeholder="Geben Sie hier Ihre Wunschdomain ein"**, welcher als Arbeitsanweisung dient.
+Das Formular beinhaltet zudem ein Input Tag, welches als Textfeld definiert wird. Dieses besitzt die ID **id="eingabefeld"**, welche in index.css genauer definiert wird und den Infotext **placeholder="Geben Sie hier Ihre Wunschdomain ein"**, welcher als Arbeitsanweisung dient.
 
 `value={props.domainName} onChange={props.changeDomain}/>`
 Der Wert dieses Textfelds wird mit **value={props.domainName}** den Eigenschaften von domainName zugewiesen. Das Target hierfür ist das JSX Attribut "domainName" in list.js, welches den State "domainName" enthält.
