@@ -34,13 +34,16 @@ Selbiges wird für ein anderes Objekt b gemacht, nur wird hier die Konstante var
 Hier wird eine lokale Variable namens **comparison auf 0** gesetzt, mit 0 wird noch nichts an der Reihenfolge des Arrays geändert.
 
 `if (varA > varB) { comparison = 1;}`
-Die Konstanten varA und varB werden miteinander verglichen. Wenn **varA größer als varB **ist, wird **comparison auf den 1** gesetzt. Mit comparison = 1 wird varA auf einen höhreren Index als varB gesetzt, also kommt varB jetzt als als erstes in der Reihenfolge.
+Die Konstanten varA und varB werden miteinander verglichen. Wenn **varA größer als varB** ist, wird **comparison auf den 1** gesetzt. Mit comparison = 1 wird varA auf einen höhreren Index als varB gesetzt, also kommt varB jetzt als als erstes in der Reihenfolge.
  
 `else if (varA < varB) { comparison = -1;}`
-Wenn **varA nicht größer als varB **ist, wird **comparison auf -1** gesetzt. Mit comparison = -1 wird der Index von varA auf einen niedrigeren Wert als den des Index von varB gesetzt. Dadurch kommt varA in der Reihenfolge jetzt als erstes.
+Wenn **varA nicht größer als varB ** ist, wird **comparison auf -1** gesetzt. Mit comparison = -1 wird der Index von varA auf einen niedrigeren Wert als den des Index von varB gesetzt. Dadurch kommt varA in der Reihenfolge jetzt als erstes.
+
+Es werden die Fälle (varA > varB) und (varA < varB) geprüft. Für denn Fall, dass **varA gleich varB** ist, ändert sich der Wert von comparison nicht und bleibt auf dem Anfangswert von 0.
 
 `return comparison`
 Am Ende der Funktion wird der **Wert von comparison zurückgeliefert**.
+
 
 ***
 
