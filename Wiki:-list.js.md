@@ -45,7 +45,7 @@ Danach wird der State neu definiert. Mit **domains: sorted** weisen wir dem Arra
 
 Dieser Vorgang wird für jede Spalte der Tabelle vorgenommen. Domain (domainName) - Status (domainAvailability) - zuletzt geprüft (timeChecked) - hinzugefügt (timeAdded).
 
-{this.renderTableData()}
+`{this.renderTableData()}`
 Hier wird die funktion renderTableData gerendert.
 
 `export default List;`
