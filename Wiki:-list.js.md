@@ -42,7 +42,11 @@ Diese Funktion enthält die Constante "sorted", welche Eigenschaften zugewiesen 
   `domains: sorted`
     `});`
 Danach wird der State neu definiert. Mit **domains: sorted** weisen wir dem Array "domains" die Constante "sorted" zu.
-                                 
-                            
 
-export default List;
+Dieser Vorgang wird für jede Spalte der Tabelle vorgenommen. Domain (domainName) - Status (domainAvailability) - zuletzt geprüft (timeChecked) - hinzugefügt (timeAdded).
+
+{this.renderTableData()}
+Hier wird die funktion renderTableData gerendert.
+
+`export default List;`
+Mit **export default List;** wird zuletzt das Component exportiert. Dies ist innerhalb der React Syntax notwendig, da alle Components in App.js imporotiert und von dort gesammelt ausgegeben werden. Woraus unsere Website besteht.
