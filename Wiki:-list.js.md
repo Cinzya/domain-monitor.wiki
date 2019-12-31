@@ -36,7 +36,7 @@ Ein Div-Contaienr mit der Klasse **className="table-scrollable"**, um im index.c
 In der Tabelle wird ein Button eingefügt mit einer onClick Funktion.
 
 `const sorted = this.state.domains.sort(this.compare("domainName"));`
-Diese Funktion enthält die Constante "sorted", welche Eigenschaften zugewiesen werden. Mit **this.state.domains.sort** wird der State domains _**(sort??) **_ angesprochen. Der Parameter dieses States ist die compare Funktion, welche sich mit **(this.compare("domainName"))** auf den String "domainName" bezieht.
+Diese Funktion enthält die Constante "sorted", welche Eigenschaften zugewiesen werden. Mit **this.state.domains.sort** wird der State domains (sort) angesprochen. Der Parameter dieses States ist die compare Funktion, welche sich mit **(this.compare("domainName"))** auf den String "domainName" bezieht. Die sort() Methode sortiert die Elemente des Arrays in-place und gibt das Array zurück. 
 
 `this.setState({`
   `domains: sorted`
