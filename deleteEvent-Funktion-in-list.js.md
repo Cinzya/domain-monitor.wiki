@@ -1,0 +1,1 @@
+Die deleteEvent Funktion hat die Aufgabe, eine Zeile zu löschen. 
