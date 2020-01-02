@@ -12,7 +12,7 @@ Das Component App.js beinhaltet die Applikation unseres Projektes.
 Das App Component wird definiert:
 `class App extends Component {}` 
 
-Durch `render()` wird gerendert das Component und ausgegeben. 
+Durch die Methode `render()` wird das Component gerendert und schließlich ausgegeben. 
 
 
 `return()` gibt an, welcher Inhalt innerhalb des App Components gerendert werden soll. Es wird ein `<div></div>` mit der Klasse _App_ gerendert. Innerhalb dieses _div Containers_ wird das Component `<Navigation/>` gerendert und innerhalb eines _main Containers_ die Components `<Intro/>` und `<List/>` 
