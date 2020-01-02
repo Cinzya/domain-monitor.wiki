@@ -14,9 +14,15 @@ Der Parameter `1` zeigt, wie viele Elemente entfernt werden, bei uns ist es ein 
 ***
 
 ### this.setState({domains : copyRowArray})
-Nun wird der State mit Hilfe von `this.setState()` geupdatet. Dabei wird `domains` die Werte von `copyRowArray` zugewiesen.
+Nun wird der State mit Hilfe von `this.setState()` geupdatet. Dabei wird der _property_ `domains` die Werte von `copyRowArray` zugewiesen.
 
 ***
 
-### renderTableData()
-In der renderTableData() wird in dem Component `<Row/>` der _props_ `delete` definiert. 
+### delete={this.deleteEvent.bind(this, index)}
+In der renderTableData() wird in dem Component `<Row/>` der _props_ `delete` definiert. Er ruft die Funktion `deleteEvent()` auf und gibt ihre index weiter. `this.deleteEvent.bind(this, index)` ist nötig, da es sich hier um einen EventHandler handelt. Er verhindert, dass `this` _undefined_ bleibt. 
+
+***
+
+### onClick={props.delete}
+In **row.js** ermöglicht `onClick={props.delete}`, dass die Zeile sich löscht, wenn man auf den Mülleimer klickt. Durch den Klick auf den Mülleimer wird der _props_ `delete` in **list.js** aufgerufen. 
+
