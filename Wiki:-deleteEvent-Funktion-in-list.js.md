@@ -1,0 +1,13 @@
+Die `deleteEvent` Funktion befindet sich in list.js und hat die Aufgabe, eine Zeile aus der Tabelle zu löschen. Sie arbeitet mit dem Parameter `index`. 
+
+### const copyRowArray = Object.assign([], this.state.domains);
+Zuerst wird eine lokale Variable `const copyRowArray` deklariert. Die Werte des aktuellen States werden mithilfe von `Object.assign([], this.state.domains)` in `copyRowArray`kopiert und ihr zugewiesen. 
+In `Object.assign([], this.state.domains)` steht der erste Parameter für das Zielobjekt, in dem die Werte kopiert werden. In dem Fall heißt `[]`, dass die Werte in ein leeres Array kopiert werden. 
+Der zweite Parameter ist die Quelle, also woher die Werte herkommen. Hier ist es `this.state.domains`. 
+
+***
+
+### copyRowArray.splice (index, 1);
+Als nächstes bezweckt `copyRowArray.splice (index, 1)`, dass vorhandene Elemente aus dem Array entfernt bzw. neue Elemente hinzugefügt werden. Der Parameter `index` sagt, ab welchem Element das Array geändert werden soll.
+Der Parameter `1` zeigt, wie viele Elemente entfernt werden, bei uns ist es ein Element. Zusammenfassend: Durch diese Funktion wird genau das Element enfernt, welches die `index` hat.
+
