@@ -11,3 +11,5 @@ Der zweite Parameter ist die Quelle, also woher die Werte herkommen. Hier ist es
 Als nächstes bezweckt `copyRowArray.splice (index, 1)`, dass vorhandene Elemente aus dem Array entfernt bzw. neue Elemente hinzugefügt werden. Der Parameter `index` sagt, ab welchem Element das Array geändert werden soll.
 Der Parameter `1` zeigt, wie viele Elemente entfernt werden, bei uns ist es ein Element. Zusammenfassend: Durch diese Funktion wird genau das Element enfernt, welches die `index` hat.
 
+### this.setState({domains : copyRowArray})
+Nun wird der State mit Hilfe von `this.setState()` geupdatet. 
