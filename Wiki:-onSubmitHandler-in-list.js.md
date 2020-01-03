@@ -1,7 +1,8 @@
 Der `onSubmitHandler(event)` ist das Event, bei welchem die eingegebene Domain überprüft werden soll. Sie wird bei dem Klick auf den Hinzufügen Button ausgelöst, welcher sich in input-field.js befindet.
 
 `event.preventDefault();`
-Durch **event.isDefaultPrevented ()** wird ermittelt, ob diese Methode von einem Ereignishandler aufgerufen wurde, welcher durch dieses Ereignis ausgelöst wurde. Diese wird benötigt, damit das Default Event der Methode nicht greift.
+Durch **event.isDefaultPrevented ()** wird ermittelt, ob diese Methode von einem Ereignishandler aufgerufen wurde, welcher durch dieses Ereignis ausgelöst wurde. Diese wird benötigt, damit das Default Event der Methode nicht greift, das heißt, es wird durch diese Methode kein Formular übermittelt.
+
 
 `console.log(this.state);`
 Als nächstes werden mit  **console.log(this.state);** die State-Werte auf der Konsole ausgegeben.
