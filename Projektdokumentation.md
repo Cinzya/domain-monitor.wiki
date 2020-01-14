@@ -40,7 +40,7 @@ Als Voraussetzung der Projektarbeit diente das Scrum-Verfahren, in dem wir uns k
 Da ein Großteil der Gruppe noch nicht wirklich praktische Erfahrungen mit Programmierung sammeln konnte, viel es uns sehr schwer in das Projekt hineinzufinden. Deshalb konnten wir einen Daily-Scrum nicht umsetzen. Auch im Hinblick auf andere Module innerhalb unseres Studiums wäre ein Daily Scrum nicht umsetzbar gewesen.
 Durch das Scrum-Verfahren und der damit verbundenen Review fiel uns sehr schnell auf, dass unsere Ziele für das Projekt doch sehr hoch ambitioniert waren. Wir beschlossen deshalb gemeinschaftlich auf die BackEnd-Lösung zu verzichten und uns nur dem Frontend zu widmen. Dadurch fiel ebenfalls die Intervallüberprüfung und die Mail-Benachrichtigung weg.
 
-Da wir uns auch im Umgang mit Git noch unsicher waren, eröffneten wir verschiedene Branches zu jeweiligen Aufgaben.
+Da wir uns auch im Umgang mit Git noch unsicher waren und um zu vermeiden, dass die Person mit den meisten Kenntnissen den Großteil des Code schreibt, eröffneten wir verschiedene Branches zu jeweiligen Aufgaben. Das führte dazu, dass der Großteil der Gruppe kaum Commits auf dem Master Branch hat.
 Damit uns der Einstieg in das Projekt leichter viel, versuchten wir gemeinsam zu programmieren und gemeinsam den Code zu verstehen.
 
 Für die API Abfrage bezüglich der Prüfung von Domains wurde https://domain-availability-api.whoisxmlapi.com/ verwendet.
@@ -72,6 +72,10 @@ Beispielsweise testeten viele Dokumentationen/Praxisbeispiele mit unterschiedlic
 Durch die Code Coverage lassen sich unsere Tests überprüfen. 
 Leider ist diese nicht komplett richtig, da wir die _compare function_ und _onsubmit function_ seperat in eine Datei und dadurch auch eine eigene Test-Datei haben. Das war notwendig, da die Tests mit React so nicht funktionierten. Diese werden nicht in der Coverage berücksichtig, obwohl sie getestet wurden.
 
+> Welche Art von Testing
+> Was wurde getestet
+> Was wurde nicht getestet -> Warum
+
 **Probleme Zusammengefasst:**
 - großer Zeitaufwand wurde benötigt
 - Fehlendes Programmierverständnis
@@ -91,3 +95,5 @@ Leider ist diese nicht komplett richtig, da wir die _compare function_ und _onsu
 ## Feedback
 Eine längere Einarbeitungszeit für Anfänger wäre ganz gut gewesen. 
 So hatte man ständig neue Deadlines und Abgaben und konnte sich nicht richtig auf Verständnis fokussieren.
+Durch die fehlenden Skills oder dem allgemeinen Programmierverständnis wurden die Erwartungen an den Kurs etwas zu hoch eingeschätzt.
+Wir haben uns Mühe, zu verstehen, zu schreiben, zu testen, aber am Ende nur mit bedingtem Erfolg.
