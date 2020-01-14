@@ -68,6 +68,9 @@ Zusätzlich haben wir Enzyme installiert, da dies mehr Funktionen mitbringt. Enz
 Zunächst haben wir uns mit der Materie des Testings auseinandergesetzt, in Dokumentationen eingelesen und Praxisbeispiele und Tutorials angesehen. Da jedes Beispiel jedoch anders aufgezogen war, taten wir uns schwer mit einer strukturierten Vorgehensweise.
 Beispielsweise testeten viele Dokumentationen/Praxisbeispiele mit unterschiedlichen Tools, wie der Testing Library in React, den React Test Utils und Enzyme, bzw. mit nur jeweils einer dieser.
 
+Durch die Code Coverage lassen sich unsere Tests überprüfen. 
+Leider ist diese nicht komplett richtig, da wir die _compare function_ und _onsubmit function_ seperat in eine Datei und dadurch auch eine eigene Test-Datei haben. Das war notwendig, da die Tests mit React so nicht funktionierten. Diese werden nicht in der Coverage berücksichtig, obwohl sie getestet wurden.
+
 **Probleme Zusammengefasst:**
 - großer Zeitaufwand wurde benötigt
 - Fehlendes Programmierverständnis
