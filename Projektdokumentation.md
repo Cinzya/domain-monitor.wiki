@@ -49,8 +49,9 @@ Dort registrierten wir uns und erwarben so den API Key, welcher durch den kosten
 Die Installation von Redux als Verwaltung wurde ebenfalls probiert, hat nach längerem Versuchen jedoch nicht funktioniert. Da uns dadurch zu viel Zeit verloren ging, haben wir auch diese Idee verworfen und unser Projekt nur mit React entwickelt.
 Problem hierbei: React Redux wurde durch das Referat in erster Linie theoretisch verstanden. Zeit
 
-**Refreshbutton:**
-Diese Idee wurde nach längerem erfolglosen Versuchen zu programmieren von dem Projekt verworfen.
+**Refresh-Button:**
+Die Idee und das Konzept hinter dem Refresh-Button war, dass mit diesem die in der Liste gespeicherten Domains hinsichtlich ihrer Verfügbarkeit und dem Datum ihrer letzten Überprüfung aktualisiert werden sollten.
+Der Button wurde auf dem Branch "refreshbutton" angefangen und wenn man sich den Domain Monitor dort anschaut, findet man auch den "Aktualisieren"-Button. Er wurde in input-field.js angelegt und mit einer Funktion in list.js vernüpft. Das Problem bei der Umsetzung war, dass das Zugreifen auf die States der Domains, die in der Liste gespeichert wurden, sich als schwierig gestaltete. Das lag daran, dass beim Zugriff auf `this.state.domains.domainName` undefined als Ergebnis geliefert wurde. Aufgrund fehlendem Verständnis und vor allem fehlender Zeit wurde der Refresh-Button dann auf Eis gelegt, um sich auf die weiteren Probleme des Projekts fixieren zu können.
 
 **Service Worker:** <br>
 Da wir uns gegen ein Backend entschieden hatten, aber trotzdem nicht wollten, dass die Informationen über Domains bei jedem Reload der Seite verloren gehen, entschieden wir uns einen Service Worker zu implementieren. Dieser sollte die Daten dann im Browser Cache speichern, sodass sie bei einem erneuten Aufruf der Seite, sowie bei fehlender Internetverbindung, noch verfügbar sind. Dies erprobten wir an einer einfachen Beispielseite. <br>
@@ -128,11 +129,11 @@ Leider ist diese nicht komplett richtig, da wir die _compare function_ und _onsu
 - Intervallüberprüfung
 - Mail-Benachrichtigung
 - Redux
-- Refreshbutton
+- Refresh-Button
 - Serviceworker
 
 ## Feedback
 Eine längere Einarbeitungszeit für Anfänger wäre ganz gut gewesen. 
 So hatte man ständig neue Deadlines und Abgaben und konnte sich nicht richtig auf Verständnis fokussieren.
 Durch die fehlenden Skills oder dem allgemeinen Programmierverständnis wurden die Erwartungen an den Kurs etwas zu hoch eingeschätzt.
-Wir haben uns Mühe, zu verstehen, zu schreiben, zu testen, aber am Ende nur mit bedingtem Erfolg.
+Wir gaben uns Mühe, zu verstehen, zu schreiben, zu testen, aber am Ende nur mit bedingtem Erfolg.
