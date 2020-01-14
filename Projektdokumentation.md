@@ -38,7 +38,7 @@ Nach der Installation von React wurde die HTML-Seite in die oben genannten Compo
 Als Voraussetzung der Projektarbeit diente das Scrum-Verfahren, in dem wir uns kleine Ziele für jeweils 2 Wochen setzten, an denen auch mit dem Dozenten mit der Review der Projektstand besprochen wurde.
 
 Da ein Großteil der Gruppe noch nicht wirklich praktische Erfahrungen mit Programmierung sammeln konnte, viel es uns sehr schwer in das Projekt hineinzufinden. Deshalb konnten wir einen Daily-Scrum nicht umsetzen. Auch im Hinblick auf andere Module innerhalb unseres Studiums wäre ein Daily Scrum nicht umsetzbar gewesen.
-Auch im Hinblick auf das Scrum-Verfahren und der damit verbundenen Review fiel uns sehr schnell auf, dass unsere Ziele für das Projekt doch sehr hoch ambitioniert waren. Wir beschlossen deshalb gemeinschaftlich auf die BackEnd-Lösung zu verzichten und uns nur dem Frontend zu widmen.
+Durch das Scrum-Verfahren und der damit verbundenen Review fiel uns sehr schnell auf, dass unsere Ziele für das Projekt doch sehr hoch ambitioniert waren. Wir beschlossen deshalb gemeinschaftlich auf die BackEnd-Lösung zu verzichten und uns nur dem Frontend zu widmen. Dadurch fiel ebenfalls die Intervallüberprüfung und die Mail-Benachrichtigung weg.
 
 Da wir uns auch im Umgang mit Git noch unsicher waren, eröffneten wir verschiedene Branches zu jeweiligen Aufgaben.
 Damit uns der Einstieg in das Projekt leichter viel, versuchten wir gemeinsam zu programmieren und gemeinsam den Code zu verstehen.
@@ -48,15 +48,15 @@ Dort registrierten wir uns und erwarben so den API Key, welcher durch den kosten
 
 Die Installation von Redux als Verwaltung wurde ebenfalls probiert, hat nach längerem Versuchen jedoch nicht funktioniert. Da uns dadurch zu viel Zeit verloren ging, haben wir auch diese Idee verworfen und unser Projekt nur mit React entwickelt.
 
-**Refreshbutton **
+**Refreshbutton:**
 Diese Idee wurde nach längerem erfolglosen Versuchen zu programmieren von dem Projekt verworfen.
 
-**Serviceworker**
+**Serviceworker:**
 Diese Idee wurde nach längerem erfolglosen Versuchen zu programmieren von dem Projekt verworfen.
 
 ## Testing
 Da wir Probleme hatten, unseren eigenen Code richtig zu verstehen, schrieben wir zu einzelnen Funktionen Dokumentationen, welche uns auch als Grundlage für die Testings dienen sollte.
-Nach Wochenlanger Recherche bezüglich dem Testing in React und der nicht funktionierenden Umsetzung baten wir den Dozenten um Hilfe.
+Nach wochenlanger Recherche bezüglich dem Testing in React und der nicht funktionierenden Umsetzung baten wir den Dozenten um Hilfe.
 Insgesamt war das Testing der langwierigste Prozess des ganzen Projekts. Zeitlich haben wir uns damit ca. 6 Wochen beschäftigt.
 
 ### Besonderheiten in React
@@ -65,7 +65,7 @@ Mit der Installation von React wird Jest automatisch mit eingebunden.
 Zusätzlich haben wir Enzyme installiert, da dies mehr Funktionen mitbringt. Enzyme ist ein JavaScript-Testprogramm für React, mit dem sich die Ausgabe der React Components einfacher testen lässt.
 
 ### Herangehensweise und Probleme
-Zunächst haben wir uns mit der Materie des Testings auseinandergesetzt, in Dokumentationen eingelesen und Praxisbeispiele und Tutorials angesehen. Da jedes Beispiel jedoch anders aufgezogen war, taten wir uns schwer mit einer Strukturierten Vorgehensweise.
+Zunächst haben wir uns mit der Materie des Testings auseinandergesetzt, in Dokumentationen eingelesen und Praxisbeispiele und Tutorials angesehen. Da jedes Beispiel jedoch anders aufgezogen war, taten wir uns schwer mit einer strukturierten Vorgehensweise.
 Beispielsweise testeten viele Dokumentationen/Praxisbeispiele mit unterschiedlichen Tools, wie der Testing Library in React, den React Test Utils und Enzyme, bzw. mit nur jeweils einer dieser.
 
 **Probleme Zusammengefasst:**
@@ -78,6 +78,8 @@ Beispielsweise testeten viele Dokumentationen/Praxisbeispiele mit unterschiedlic
 
 **Verworfene Ideen:**
 - BackEnd-Lösung
+- Intervallüberprüfung
+- Mail-Benachrichtigung
 - Redux
 - Refreshbutton
 - Serviceworker
