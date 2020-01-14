@@ -47,6 +47,7 @@ Für die API Abfrage bezüglich der Prüfung von Domains wurde https://domain-av
 Dort registrierten wir uns und erwarben so den API Key, welcher durch den kostenlosen Account jedoch ein Limit von 500 Aufrufen im Monat hat. Bei der Entwicklung des Domain-Monitors kam das teilweise sehr schnell zusammen.
 
 Die Installation von Redux als Verwaltung wurde ebenfalls probiert, hat nach längerem Versuchen jedoch nicht funktioniert. Da uns dadurch zu viel Zeit verloren ging, haben wir auch diese Idee verworfen und unser Projekt nur mit React entwickelt.
+Problem hierbei:
 
 **Refreshbutton:**
 Diese Idee wurde nach längerem erfolglosen Versuchen zu programmieren von dem Projekt verworfen.
@@ -86,3 +87,7 @@ Leider ist diese nicht komplett richtig, da wir die _compare function_ und _onsu
 - Redux
 - Refreshbutton
 - Serviceworker
+
+## Feedback
+Eine längere Einarbeitungszeit für Anfänger wäre ganz gut gewesen. 
+So hatte man ständig neue Deadlines und Abgaben und konnte sich nicht richtig auf Verständnis fokussieren.
