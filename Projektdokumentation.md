@@ -1,3 +1,4 @@
+# Domain-Monitor
 Unser Projekt ist ein Domain Monitor.
 Er dient zur Prüfung, ob Wunsch-Domains bereits vergeben bzw. noch verfügbar sind.
 Die Überprüfung von mehreren Domains ist möglich.
@@ -7,12 +8,12 @@ Domains, welche man nicht mehr speichern möchte, können aus der Liste gelösch
 Unser Domain-Monitor enthält zudem einen Infotext auf der linken Seite und eine Fußzeile mit Impressum und Datenschutz.
 Aus Zeitgründen sind diese Punkte nicht verfügbar, sie dienen lediglich als Dummy.
 
-### Herangehensweise
+## Herangehensweise
 Im Rahmen unseres Moduls Web Engineering wurden verschiedene JavaScript Frameworks besprochen. Dadurch lernten wir React Redux kennen. Da wir uns mit diesem Framework für das Referat näher auseinandersetzen mussten, fanden wir auch Gefallen an der Struktur.
 Wir hatten im Allgemeinen noch keine Kenntnisse in JavaScript und begannen das Projekt damit, uns über JS zu informieren. Durch die fehlende Programmiererfahrung unsererseits kamen wir dabei nur sehr schleppend voran.
 Da React eine gewisse Ordnung mitbringt, entschieden wir uns unser Projekt auch in React umzusetzen.
 
-Das geschah in die Aufteilung der Logik in verschiedene Components. Dadurch erhält man eine übersichtliche Struktur. Für Anfänger ist das hilfreich.
+Das geschah mit Aufteilung der Logik in verschiedene Components. Dadurch erhält man eine übersichtliche Struktur. Für Anfänger ist das hilfreich.
 Unsere Components bestehen aus:
 * **intro.js** // Enthält den Introtext auf der linken Seite der Website
 * **input-field.js** // Enthält das Eingabefeld, in dem die Wunschdomain eingetragen werden kann und den Hinzufügen-Button, welcher die Aktion der Domain-Prüfung auslöst
@@ -20,21 +21,63 @@ Unsere Components bestehen aus:
 * **navigation.js** // Enthält die Fußzeile mit Impressum und Datenschutz
 * **row.js** // Enthält die Tabelle, in der die einzelnen Zeilen gespeichert werden
 
-### Erste Schritte
+## Erste Schritte
+Anfangs erarbeiteten wir User Stories für unser Projekt. Daraus wurde deutlich, welche Vorstellungen wir hatten und konnten diese stückchenweise abarbeiten. Wir dachten zunächst auch an eine Backend-Lösung.
+Die jeweils abgefragten Domains sollten immer in der Liste angezeigt werden, wenn sich User einloggen.
+Zudem dachten wir an eine Intervallüberprüfung, bei der der User selbst in den Einstellungen auswählen konnte, in welchem zeitlichen Abstand die Verfügbarkeit der Domains überprüft werden soll.
+Der User sollte daraufhin eine Mail mit den Informationen bekommen.
+Ebenfalls dachten wir an eine Speicherung der Domains in der Liste, sobald diese geschlossen wird und an einen Refreshbutton, bei dem per Klick alle hinzugefügten Domains erneut abgefragt und überprüft werden.
+
 Wir sammelten grundlegende Informationen über React Redux und begannen mit React Tutorials auch im Rahmen der Präsentation zu arbeiten und uns in die Materie einzulesen.
 Wir erarbeiteten ein Konzept der Website, welche Funktionen verwendet werden sollen und brachten das grobe Design zunächst zu Papier.
 Wir lernten GitHub kennen und informierten uns über das Arbeiten mit der Plattform.
-Die Umsetzung zu einer HTML-Struktur und das dazugehörige Design in CSS viel uns als Anfang sehr leicht.
+Die Umsetzung des Konzepts zu einer HTML-Struktur und das dazugehörige Design in CSS viel uns als Anfang sehr leicht.
+Nach der Installation von React wurde die HTML-Seite in die oben genannten Components aufgeteilt.
 
+## Arbeiten am Projekt
+Als Voraussetzung der Projektarbeit diente das Scrum-Verfahren, in dem wir uns kleine Ziele für jeweils 2 Wochen setzten, an denen auch mit dem Dozenten mit der Review der Projektstand besprochen wurde.
 
-Probleme:
+Da ein Großteil der Gruppe noch nicht wirklich praktische Erfahrungen mit Programmierung sammeln konnte, viel es uns sehr schwer in das Projekt hineinzufinden. Deshalb konnten wir einen Daily-Scrum nicht umsetzen. Auch im Hinblick auf andere Module innerhalb unseres Studiums wäre ein Daily Scrum nicht umsetzbar gewesen.
+Auch im Hinblick auf das Scrum-Verfahren und der damit verbundenen Review fiel uns sehr schnell auf, dass unsere Ziele für das Projekt doch sehr hoch ambitioniert waren. Wir beschlossen deshalb gemeinschaftlich auf die BackEnd-Lösung zu verzichten und uns nur dem Frontend zu widmen.
 
-Prozess:
-- Scrum
-- Daily Scrum
-- Review
+Da wir uns auch im Umgang mit Git noch unsicher waren, eröffneten wir verschiedene Branches zu jeweiligen Aufgaben.
+Damit uns der Einstieg in das Projekt leichter viel, versuchten wir gemeinsam zu programmieren und gemeinsam den Code zu verstehen.
 
-Testings:
-- Herangehensweise
-- Voraussetzungen im Bezug auf React
-- Probleme
+Für die API Abfrage bezüglich der Prüfung von Domains wurde https://domain-availability-api.whoisxmlapi.com/ verwendet.
+Dort registrierten wir uns und erwarben so den API Key, welcher durch den kostenlosen Account jedoch ein Limit von 500 Aufrufen im Monat hat. Bei der Entwicklung des Domain-Monitors kam das teilweise sehr schnell zusammen.
+
+Die Installation von Redux als Verwaltung wurde ebenfalls probiert, hat nach längerem Versuchen jedoch nicht funktioniert. Da uns dadurch zu viel Zeit verloren ging, haben wir auch diese Idee verworfen und unser Projekt nur mit React entwickelt.
+
+**Refreshbutton **
+Diese Idee wurde nach längerem erfolglosen Versuchen zu programmieren von dem Projekt verworfen.
+
+**Serviceworker**
+Diese Idee wurde nach längerem erfolglosen Versuchen zu programmieren von dem Projekt verworfen.
+
+## Testing
+Da wir Probleme hatten, unseren eigenen Code richtig zu verstehen, schrieben wir zu einzelnen Funktionen Dokumentationen, welche uns auch als Grundlage für die Testings dienen sollte.
+Nach Wochenlanger Recherche bezüglich dem Testing in React und der nicht funktionierenden Umsetzung baten wir den Dozenten um Hilfe.
+Insgesamt war das Testing der langwierigste Prozess des ganzen Projekts. Zeitlich haben wir uns damit ca. 6 Wochen beschäftigt.
+
+### Besonderheiten in React
+React testet mit Jest, ein JavaScript-Test-Framework.
+Mit der Installation von React wird Jest automatisch mit eingebunden.
+Zusätzlich haben wir Enzyme installiert, da dies mehr Funktionen mitbringt. Enzyme ist ein JavaScript-Testprogramm für React, mit dem sich die Ausgabe der React Components einfacher testen lässt.
+
+### Herangehensweise und Probleme
+Zunächst haben wir uns mit der Materie des Testings auseinandergesetzt, in Dokumentationen eingelesen und Praxisbeispiele und Tutorials angesehen. Da jedes Beispiel jedoch anders aufgezogen war, taten wir uns schwer mit einer Strukturierten Vorgehensweise.
+Beispielsweise testeten viele Dokumentationen/Praxisbeispiele mit unterschiedlichen Tools, wie der Testing Library in React, den React Test Utils und Enzyme, bzw. mit nur jeweils einer dieser.
+
+**Probleme Zusammengefasst:**
+- großer Zeitaufwand wurde benötigt
+- Fehlendes Programmierverständnis
+- zu hohe Anforderungen von uns selbst am Anfang
+- Fühlen von Hoffnungslosigkeit führte zu Demotivation
+- generell saßen wir oft stundenlang online zusammen und haben versucht Probleme im Code zu lösen ohne richtige Ergebnisse
+- größtes Problem: Testing
+
+**Verworfene Ideen:**
+- BackEnd-Lösung
+- Redux
+- Refreshbutton
+- Serviceworker
