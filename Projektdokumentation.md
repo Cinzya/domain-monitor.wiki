@@ -52,8 +52,47 @@ Problem hierbei: React Redux wurde durch das Referat in erster Linie theoretisch
 **Refreshbutton:**
 Diese Idee wurde nach längerem erfolglosen Versuchen zu programmieren von dem Projekt verworfen.
 
-**Serviceworker:**
-Diese Idee wurde nach längerem erfolglosen Versuchen zu programmieren von dem Projekt verworfen.
+**Service Worker:** <br>
+Da wir uns gegen ein Backend entschieden hatten, aber trotzdem nicht wollten, dass die Informationen über Domains bei jedem Reload der Seite verloren gehen, entschieden wir uns einen Service Worker zu implementieren. Dieser sollte die Daten dann im Browser Cache speichern, sodass sie bei einem erneuten Aufruf der Seite, sowie bei fehlender Internetverbindung, noch verfügbar sind. Dies erprobten wir an einer einfachen Beispielseite. <br>
+Die Implementierung eines Service Workers (SW) läuft in etwa so ab:<br><br>
+Zuerst muss der SW registriert werden und ihm wird ein Scope zugewiesen, in dem er laufen soll.  
+
+```javascript
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/sw_prototype/sw.js', { scope: '/sw_prototype/' }).then(function(reg) {
+      // Registrierung erfolgreich
+      console.log('Registrierung erfolgreich. Scope ist ' + reg.scope);
+    }).catch(function(error) {
+      // Registrierung fehlgeschlagen
+      console.log('Registrierung fehlgeschlagen mit ' + error);
+    });
+  };
+```
+
+Dann folgt die Aktivierung, in dem der Offline Cache mit den gewünschten Daten gefüllt wird. 
+
+```javascript
+self.addEventListener('install', function(event) {
+    event.waitUntil(
+      caches.open('v1').then(function(cache) {
+        return cache.addAll([
+          '/sw_prototype/',
+          '/sw_prototype/index.html',
+          '/sw_prototype/css/style.css',
+          '/sw_prototype/app.js',
+          '/sw_prototype/image-list.js',
+          '/sw_prototype/img/cat1.jpg',
+          '/sw_prototype/img/cat2.jpg',
+          '/sw_prototype/img/cat3.jpg',
+          '/sw_prototype/img/cat4.jpg',
+          '/sw_prototype/img/cat5.jpg'
+        ]);
+      })
+    );
+  });
+```
+Mit Hilfe eines fetch-Events kann man nun dem SW sagen, was er mit den gecachten Daten anfangen soll. Hier begannen aber die Probleme. In der Console bekamen wir die Bestätigung, dass der SW erfolgreich registriert wurde und unter Sources stand SW (activated). Allerdings schafften wir es nicht, dass die Daten offline wiedergegeben wurden, also die eigentliche Funktion des SW. Das war unser Stand beim nächsten Sprint Review. Dort entschieden wir zusammen mit dem Dozenten, den Service Worker aus Zeitgründen zu verwerfen. 
+
 
 ## Testing
 Da wir Probleme hatten, unseren eigenen Code richtig zu verstehen, schrieben wir zu einzelnen Funktionen Dokumentationen, welche uns auch als Grundlage für die Testings dienen sollte.
