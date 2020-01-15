@@ -46,8 +46,10 @@ Damit uns der Einstieg in das Projekt leichter viel, versuchten wir gemeinsam zu
 Für die API Abfrage bezüglich der Prüfung von Domains wurde https://domain-availability-api.whoisxmlapi.com/ verwendet.
 Dort registrierten wir uns und erwarben so den API Key, welcher durch den kostenlosen Account jedoch ein Limit von 500 Aufrufen im Monat hat. Bei der Entwicklung des Domain-Monitors kam das teilweise sehr schnell zusammen.
 
-Die Installation von Redux als Verwaltung wurde ebenfalls probiert, hat nach längerem Versuchen jedoch nicht funktioniert. Da uns dadurch zu viel Zeit verloren ging, haben wir auch diese Idee verworfen und unser Projekt nur mit React entwickelt.
-Problem hierbei: React Redux wurde durch das Referat in erster Linie theoretisch verstanden. Zeit
+**Redux:**
+Ursprünglich hatten wir vor, React zusammen mit Redux zu verwenden.
+Die Installation von Redux als Verwaltungstool hat leider nach längeren Versuchen nicht funktioniert. Aufgrund des großen Zeitverlusts haben wir auch diese Idee verworfen und unser Projekt nur mit React entwickelt.
+Problem hierbei: React Redux wurde durch das Referat in erster Linie theoretisch verstanden. 
 
 **Refresh-Button:**
 Die Idee und das Konzept hinter dem Refresh-Button war, dass mit diesem die in der Liste gespeicherten Domains hinsichtlich ihrer Verfügbarkeit und dem Datum ihrer letzten Überprüfung aktualisiert werden sollten.
