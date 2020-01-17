@@ -48,8 +48,8 @@ Dort registrierten wir uns und erwarben so den API Key, welcher durch den kosten
 
 **Redux:**
 Ursprünglich hatten wir vor, React zusammen mit Redux zu verwenden.
-Die Installation von Redux als Verwaltungstool hat leider nach längeren Versuchen nicht funktioniert. Aufgrund des großen Zeitverlusts haben wir auch diese Idee verworfen und unser Projekt nur mit React entwickelt.
-Problem hierbei: React Redux wurde durch das Referat in erster Linie theoretisch verstanden. 
+Die Installation von Redux als Verwaltungstool hat auf dem Branch _reduxtest_ leider nach längeren Versuchen nicht funktioniert. Das Problem hierbei war die Verknüpfung zwischen Redux und React. Das lag vermutlich daran, dass React Redux durch das Referat in erster Linie theoretisch verstanden wurde. Aufgrund des großen Zeitverlusts haben wir auch diese Idee verworfen und unser Projekt nur mit React entwickelt. 
+In der Phase des Testings hat sich unser Project Lead nochmals mit Redux beschäftigt. Das Setup hat auf dem Branch _Redux_ funktioniert. Da der Großteil der Gruppe aber bereits im React Testing befand, blieb keine Zeit mehr sich ausführlich mit Redux bzw. Testing in Redux zu befassen. Gemeinschaftlich wurde demnach beschlossen, Redux nicht zu verwenden.
 
 **Refresh-Button:**
 Die Idee und das Konzept hinter dem Refresh-Button war, dass mit diesem die in der Liste gespeicherten Domains hinsichtlich ihrer Verfügbarkeit und dem Datum ihrer letzten Überprüfung aktualisiert werden sollten.
@@ -114,9 +114,9 @@ Beispielsweise testeten viele Dokumentationen/Praxisbeispiele mit unterschiedlic
 Durch die Code Coverage lassen sich unsere Tests überprüfen. 
 Leider ist diese nicht komplett richtig, da wir die _compare function_ und _onsubmit function_ seperat in eine Datei und dadurch auch eine eigene Test-Datei haben. Das war notwendig, da die Tests mit React so nicht funktionierten. Diese werden nicht in der Coverage berücksichtig, obwohl sie getestet wurden.
 
-> Welche Art von Testing
-> Was wurde getestet
-> Was wurde nicht getestet -> Warum
+Bezüglich des Testings haben wir hauptsächlich mit Unit Tests gearbeitet. Diese dienten auch dem besseren Verständnis.
+So wurden vor allem Buttons und Funktionen getestet. Der Mehrwert des React Testings liegt überwiegend bei dem Rendering. Bei den einzelnen Components wird getestet, ob sie richtig gerendert werden.
+
 
 **Probleme Zusammengefasst:**
 - großer Zeitaufwand wurde benötigt
