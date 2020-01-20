@@ -22,11 +22,11 @@ Unsere Components bestehen aus:
 * **row.js** // Enthält die Tabelle, in der die einzelnen Zeilen gespeichert werden
 
 ## Erste Schritte
-Anfangs erarbeiteten wir User Stories für unser Projekt. Daraus wurde deutlich, welche Vorstellungen wir hatten und konnten diese stückchenweise abarbeiten. Wir dachten zunächst auch an eine Backend-Lösung.
-Die jeweils abgefragten Domains sollten immer in der Liste angezeigt werden, wenn sich User einloggen.
-Zudem dachten wir an eine Intervallüberprüfung, bei der der User selbst in den Einstellungen auswählen konnte, in welchem zeitlichen Abstand die Verfügbarkeit der Domains überprüft werden soll.
+Anfangs erarbeiteten wir User Stories für unser Projekt. Daraus wurde deutlich, welche Vorstellungen wir hatten und konnten diese stückchenweise abarbeiten. Wir dachten zunächst auch an eine BackEnd-Lösung.
+Die jeweils abgefragten Domains sollten in der Liste angezeigt werden, wenn sich User einloggen.
+Zudem dachten wir an eine Intervall-Überprüfung, bei der der User selbst in den Einstellungen auswählen konnte, in welchem zeitlichen Abstand die Verfügbarkeit der Domains überprüft werden soll.
 Der User sollte daraufhin eine Mail mit den Informationen bekommen.
-Ebenfalls dachten wir an eine Speicherung der Domains in der Liste, sobald diese geschlossen wird und an einen Refresh-Button, bei dem per Klick alle hinzugefügten Domains erneut abgefragt und überprüft werden.
+Ebenfalls dachten wir an eine Speicherung der Domains in der Liste, sobald diese geschlossen wird (Serviceworker) und an einen Refresh-Button, bei dem per Klick alle hinzugefügten Domains erneut abgefragt und überprüft werden.
 
 Wir sammelten grundlegende Informationen über React Redux und begannen mit React Tutorials auch im Rahmen der Präsentation zu arbeiten und uns in die Materie einzulesen.
 Wir erarbeiteten ein Konzept der Website, welche Funktionen verwendet werden sollen und brachten das grobe Design zunächst zu Papier.
@@ -37,8 +37,8 @@ Nach der Installation von React wurde die HTML-Seite in die oben genannten Compo
 ## Arbeiten am Projekt
 Als Voraussetzung der Projektarbeit diente das Scrum-Verfahren, in dem wir uns kleine Ziele für jeweils 2 Wochen setzten, an denen auch mit dem Dozenten innerhalb der Review der Projektstand besprochen wurde.
 
-Da ein Großteil der Gruppe noch nicht wirklich praktische Erfahrungen mit Programmierung sammeln konnte, viel es uns sehr schwer in das Projekt hineinzufinden. Deshalb konnten wir einen Daily-Scrum nicht umsetzen. Auch im Hinblick auf andere Module innerhalb unseres Studiums wäre ein Daily Scrum nicht umsetzbar gewesen.
-Durch das Scrum-Verfahren und der damit verbundenen Review fiel uns sehr schnell auf, dass unsere Ziele für das Projekt doch sehr hoch ambitioniert waren. Wir beschlossen deshalb gemeinschaftlich auf die BackEnd-Lösung zu verzichten und uns nur dem Frontend zu widmen. Dadurch fiel ebenfalls die Intervall-Überprüfung und die Mail-Benachrichtigung weg.
+Da ein Großteil der Gruppe noch nicht wirklich praktische Erfahrungen mit Programmierung sammeln konnte, fiel es uns sehr schwer in das Projekt hineinzufinden. Deshalb konnten wir einen Daily-Scrum nicht umsetzen. Auch im Hinblick auf andere Module innerhalb unseres Studiums wäre ein Daily Scrum nicht umsetzbar gewesen.
+Durch das Scrum-Verfahren und der damit verbundenen Review fiel uns sehr schnell auf, dass unsere Ziele für das Projekt doch sehr hoch ambitioniert waren. Wir beschlossen deshalb gemeinschaftlich auf die BackEnd-Lösung zu verzichten und uns nur dem FrontEnd zu widmen. Dadurch fiel ebenfalls die Intervall-Überprüfung und die Mail-Benachrichtigung weg.
 
 Da wir uns auch im Umgang mit Git noch unsicher waren und um zu vermeiden, dass die Person mit den meisten Kenntnissen den Großteil des Code schreibt, eröffneten wir verschiedene Branches zu jeweiligen Aufgaben. Das führte dazu, dass der Großteil der Gruppe kaum Commits auf dem Master Branch hat.
 Damit uns der Einstieg in das Projekt leichter fiel, versuchten wir gemeinsam zu programmieren und gemeinsam den Code zu verstehen.
@@ -138,5 +138,5 @@ So wurden vor allem Buttons und Funktionen getestet. Der Mehrwert des React Test
 ## Feedback
 Eine längere Einarbeitungszeit für Anfänger wäre ganz gut gewesen. 
 So hatte man ständig neue Deadlines und Abgaben und konnte sich nicht richtig auf Verständnis fokussieren.
-Durch die fehlenden Skills oder dem allgemeinen Programmierverständnis wurden die Erwartungen an den Kurs etwas zu hoch eingeschätzt.
+Durch die fehlenden Skills oder dem allgemeinen fehlenden Programmierverständnis wurden die Erwartungen an den Kurs etwas zu hoch eingeschätzt.
 Wir gaben uns Mühe, zu verstehen, zu schreiben, zu testen, aber am Ende nur mit bedingtem Erfolg.
