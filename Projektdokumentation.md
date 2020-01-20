@@ -26,22 +26,23 @@ Anfangs erarbeiteten wir User Stories für unser Projekt. Daraus wurde deutlich,
 Die jeweils abgefragten Domains sollten immer in der Liste angezeigt werden, wenn sich User einloggen.
 Zudem dachten wir an eine Intervallüberprüfung, bei der der User selbst in den Einstellungen auswählen konnte, in welchem zeitlichen Abstand die Verfügbarkeit der Domains überprüft werden soll.
 Der User sollte daraufhin eine Mail mit den Informationen bekommen.
-Ebenfalls dachten wir an eine Speicherung der Domains in der Liste, sobald diese geschlossen wird und an einen Refreshbutton, bei dem per Klick alle hinzugefügten Domains erneut abgefragt und überprüft werden.
+Ebenfalls dachten wir an eine Speicherung der Domains in der Liste, sobald diese geschlossen wird und an einen Refresh-Button, bei dem per Klick alle hinzugefügten Domains erneut abgefragt und überprüft werden.
 
 Wir sammelten grundlegende Informationen über React Redux und begannen mit React Tutorials auch im Rahmen der Präsentation zu arbeiten und uns in die Materie einzulesen.
 Wir erarbeiteten ein Konzept der Website, welche Funktionen verwendet werden sollen und brachten das grobe Design zunächst zu Papier.
 Wir lernten GitHub kennen und informierten uns über das Arbeiten mit der Plattform.
-Die Umsetzung des Konzepts zu einer HTML-Struktur und das dazugehörige Design in CSS viel uns als Anfang sehr leicht.
+Die Umsetzung des Konzepts zu einer HTML-Struktur und das dazugehörige Design in CSS fiel uns als Anfang sehr leicht.
 Nach der Installation von React wurde die HTML-Seite in die oben genannten Components aufgeteilt.
 
 ## Arbeiten am Projekt
-Als Voraussetzung der Projektarbeit diente das Scrum-Verfahren, in dem wir uns kleine Ziele für jeweils 2 Wochen setzten, an denen auch mit dem Dozenten mit der Review der Projektstand besprochen wurde.
+Als Voraussetzung der Projektarbeit diente das Scrum-Verfahren, in dem wir uns kleine Ziele für jeweils 2 Wochen setzten, an denen auch mit dem Dozenten innerhalb der Review der Projektstand besprochen wurde.
 
 Da ein Großteil der Gruppe noch nicht wirklich praktische Erfahrungen mit Programmierung sammeln konnte, viel es uns sehr schwer in das Projekt hineinzufinden. Deshalb konnten wir einen Daily-Scrum nicht umsetzen. Auch im Hinblick auf andere Module innerhalb unseres Studiums wäre ein Daily Scrum nicht umsetzbar gewesen.
-Durch das Scrum-Verfahren und der damit verbundenen Review fiel uns sehr schnell auf, dass unsere Ziele für das Projekt doch sehr hoch ambitioniert waren. Wir beschlossen deshalb gemeinschaftlich auf die BackEnd-Lösung zu verzichten und uns nur dem Frontend zu widmen. Dadurch fiel ebenfalls die Intervallüberprüfung und die Mail-Benachrichtigung weg.
+Durch das Scrum-Verfahren und der damit verbundenen Review fiel uns sehr schnell auf, dass unsere Ziele für das Projekt doch sehr hoch ambitioniert waren. Wir beschlossen deshalb gemeinschaftlich auf die BackEnd-Lösung zu verzichten und uns nur dem Frontend zu widmen. Dadurch fiel ebenfalls die Intervall-Überprüfung und die Mail-Benachrichtigung weg.
 
 Da wir uns auch im Umgang mit Git noch unsicher waren und um zu vermeiden, dass die Person mit den meisten Kenntnissen den Großteil des Code schreibt, eröffneten wir verschiedene Branches zu jeweiligen Aufgaben. Das führte dazu, dass der Großteil der Gruppe kaum Commits auf dem Master Branch hat.
-Damit uns der Einstieg in das Projekt leichter viel, versuchten wir gemeinsam zu programmieren und gemeinsam den Code zu verstehen.
+Damit uns der Einstieg in das Projekt leichter fiel, versuchten wir gemeinsam zu programmieren und gemeinsam den Code zu verstehen.
+Wir erarbeiteten auch gemeinsam Tutorials, insbesondere das React Tutorial mit dem Tic Tac Toe Spiel, um besseres Verständnis erlangen zu können. Diese Tutorials haben auf jeden Fall geholfen, jedoch müsste man "als Anfänger" einfach mehr üben, um ein Gespür zu bekommen.
 
 Für die API Abfrage bezüglich der Prüfung von Domains wurde https://domain-availability-api.whoisxmlapi.com/ verwendet.
 Dort registrierten wir uns und erwarben so den API Key, welcher durch den kostenlosen Account jedoch ein Limit von 500 Aufrufen im Monat hat. Bei der Entwicklung des Domain-Monitors kam das teilweise sehr schnell zusammen.
@@ -49,7 +50,7 @@ Dort registrierten wir uns und erwarben so den API Key, welcher durch den kosten
 **Redux:**
 Ursprünglich hatten wir vor, React zusammen mit Redux zu verwenden.
 Die Installation von Redux als Verwaltungstool hat auf dem Branch _reduxtest_ leider nach längeren Versuchen nicht funktioniert. Das Problem hierbei war die Verknüpfung zwischen Redux und React. Das lag vermutlich daran, dass React Redux durch das Referat in erster Linie theoretisch verstanden wurde. Aufgrund des großen Zeitverlusts haben wir auch diese Idee verworfen und unser Projekt nur mit React entwickelt. 
-In der Phase des Testings hat sich unser Project Lead nochmals mit Redux beschäftigt. Das Setup hat auf dem Branch _Redux_ funktioniert. Da der Großteil der Gruppe aber bereits im React Testing befand, blieb keine Zeit mehr sich ausführlich mit Redux bzw. Testing in Redux zu befassen. Gemeinschaftlich wurde demnach beschlossen, Redux nicht zu verwenden.
+In der Phase des Testings hat sich unser Project Lead nochmals mit Redux beschäftigt. Das Setup hat auf dem Branch _redux_ funktioniert. Da sich der Großteil der Gruppe aber bereits im React Testing befand, blieb keine Zeit mehr sich ausführlich mit Redux bzw. Testing in Redux zu befassen. Gemeinschaftlich wurde demnach beschlossen, Redux nicht zu verwenden.
 
 **Refresh-Button:**
 Die Idee und das Konzept hinter dem Refresh-Button war, dass mit diesem die in der Liste gespeicherten Domains hinsichtlich ihrer Verfügbarkeit und dem Datum ihrer letzten Überprüfung aktualisiert werden sollten.
@@ -98,7 +99,7 @@ Mit Hilfe eines fetch-Events kann man nun dem SW sagen, was er mit den gecachten
 
 
 ## Testing
-Da wir Probleme hatten, unseren eigenen Code richtig zu verstehen, schrieben wir zu einzelnen Funktionen Dokumentationen, welche uns auch als Grundlage für die Testings dienen sollte.
+Da wir Probleme hatten, unseren eigenen Code richtig zu verstehen, schrieben wir zu einzelnen Funktionen Dokumentationen, welche uns auch als Grundlage für die Testings dienen sollte. Das half uns, den Code besser zu verstehen.
 Nach wochenlanger Recherche bezüglich dem Testing in React und der nicht funktionierenden Umsetzung baten wir den Dozenten um Hilfe.
 Insgesamt war das Testing der langwierigste Prozess des ganzen Projekts. Zeitlich haben wir uns damit ca. 6 Wochen beschäftigt.
 
