@@ -108,15 +108,17 @@ React testet mit Jest, ein JavaScript-Test-Framework.
 Mit der Installation von React wird Jest automatisch mit eingebunden. Es ist auch der Test-Runner in React Apps, die mit create-react-app erstellt wurden. Zusätzlich haben wir Enzyme installiert, eine ausgereifte React-Testbibliothek von AirBnB, die sowohl in node als auch im Browser funktioniert. Enzyme bringt viele Features mit, mit denen sich React Components einfacher testen lassen.
 
 ### Herangehensweise und Probleme
-Zunächst haben wir uns mit der Materie des Testings auseinandergesetzt, in Dokumentationen eingelesen und Praxisbeispiele und Tutorials angesehen. Da jedes Beispiel jedoch anders aufgezogen war, taten wir uns schwer mit einer strukturierten Vorgehensweise.
-Beispielsweise testeten viele Dokumentationen/Praxisbeispiele mit unterschiedlichen Tools, wie der Testing Library in React, den React Test Utils und Enzyme, bzw. mit nur jeweils einer dieser.
+
+Zuerst haben wir uns mit der Materie der Testings auseinandergesetzt. Wir haben uns in Dokumentationen von Jest eingelesen und viele Praxisbeispiele und Tutorials angesehen. Dbei haben wir festgestellt, dass die Vorgehensweise in jedem Tutorial bzw. Praxisbeispiel oder Dokumentation anders ist. Beispielsweise benutzten viele unterschiedliche Tools, wie die Testing Library in React, Enzyme von AirBnB, die React Test Utils, oder auch jeweils nur eines dieser. Dadurch lernte man keine klare Struktur kennen.
+
+Wir begannen unsere Tests damit, die einzelnen Components und deren rendering zu testen, da bei React allgemein der Fokus auf dem Rendering liegt. Wir testeten auch, ob Buttons oder Texte richtig gerendert werden.
+Danach fingen wir gezielt an die Klickfunktionen der Buttons zu testen und ob die dabei ausgelösten Funktionen auch wirklich aufgerufen werden.
 
 Durch die Code Coverage lassen sich unsere Tests überprüfen. 
-Leider ist diese nicht komplett richtig, da wir die _compare function_ und _onsubmit function_ seperat in eine Datei und dadurch auch eine eigene Test-Datei haben. Das war notwendig, da die Tests mit React so nicht funktionierten. Diese werden nicht in der Coverage berücksichtig, obwohl sie getestet wurden.
+Unsere Compare(key) Funktion, welche für die Sortierung der Liste verantwortlich ist, liegt für das Testing nicht innerhalb des List Components, sondern in einer separaten Datei (comparefortesting.js). Die Compare(key) Funktion wurde in plain JavaScript umgeschrieben und ohne React getestet. Leider wird der Test nicht in der Coverage berücksichtig.
 
-Bezüglich des Testings haben wir hauptsächlich mit Unit Tests gearbeitet. Diese dienten auch dem besseren Verständnis.
-So wurden vor allem Buttons und Funktionen getestet. Der Mehrwert des React Testings liegt überwiegend bei dem Rendering. Bei den einzelnen Components wird getestet, ob sie richtig gerendert werden.
-
+Da es sich bei den React Components um wiederverwendbare Einheiten handelt, eignen sich Unit Tests am besten.
+Der Mehrwert des React Testings liegt überwiegend bei dem Rendering. Bei den einzelnen Components wird getestet, ob sie richtig gerendert werden.
 
 **Probleme Zusammengefasst:**
 - großer Zeitaufwand wurde benötigt
