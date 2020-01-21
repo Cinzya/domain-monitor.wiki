@@ -100,13 +100,12 @@ Mit Hilfe eines fetch-Events kann man nun dem SW sagen, was er mit den gecachten
 
 ## Testing
 Da wir Probleme hatten, unseren eigenen Code richtig zu verstehen, schrieben wir zu einzelnen Funktionen Dokumentationen, welche uns auch als Grundlage für die Testings dienen sollte. Das half uns, den Code besser zu verstehen.
-Nach wochenlanger Recherche bezüglich dem Testing in React und der nicht funktionierenden Umsetzung baten wir den Dozenten um Hilfe.
+Nach wochenlanger Recherche bezüglich dem Testing in React und der nicht funktionierenden Umsetzung, baten wir den Dozenten um Hilfe.
 Insgesamt war das Testing der langwierigste Prozess des ganzen Projekts. Zeitlich haben wir uns damit ca. 6 Wochen beschäftigt.
 
 ### Besonderheiten in React
 React testet mit Jest, ein JavaScript-Test-Framework.
-Mit der Installation von React wird Jest automatisch mit eingebunden.
-Zusätzlich haben wir Enzyme installiert, da dies mehr Funktionen mitbringt. Enzyme ist ein JavaScript-Testprogramm für React, mit dem sich die Ausgabe der React Components einfacher testen lässt.
+Mit der Installation von React wird Jest automatisch mit eingebunden. Es ist auch der Test-Runner in React Apps, die mit create-react-app erstellt wurden. Zusätzlich haben wir Enzyme installiert, eine ausgereifte React-Testbibliothek von AirBnB, die sowohl in node als auch im Browser funktioniert. Enzyme bringt viele Features mit, mit denen sich React Components einfacher testen lassen.
 
 ### Herangehensweise und Probleme
 Zunächst haben wir uns mit der Materie des Testings auseinandergesetzt, in Dokumentationen eingelesen und Praxisbeispiele und Tutorials angesehen. Da jedes Beispiel jedoch anders aufgezogen war, taten wir uns schwer mit einer strukturierten Vorgehensweise.
