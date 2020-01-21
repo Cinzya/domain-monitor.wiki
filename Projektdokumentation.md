@@ -108,8 +108,7 @@ React testet mit Jest, ein JavaScript-Test-Framework.
 Mit der Installation von React wird Jest automatisch mit eingebunden. Es ist auch der Test-Runner in React Apps, die mit create-react-app erstellt wurden. Zusätzlich haben wir Enzyme installiert, eine ausgereifte React-Testbibliothek von AirBnB, die sowohl in node als auch im Browser funktioniert. Enzyme bringt viele Features mit, mit denen sich React Components einfacher testen lassen.
 
 ### Herangehensweise und Probleme
-
-Zuerst haben wir uns mit der Materie der Testings auseinandergesetzt. Wir haben uns in Dokumentationen von Jest eingelesen und viele Praxisbeispiele und Tutorials angesehen. Dbei haben wir festgestellt, dass die Vorgehensweise in jedem Tutorial bzw. Praxisbeispiel oder Dokumentation anders ist. Beispielsweise benutzten viele unterschiedliche Tools, wie die Testing Library in React, Enzyme von AirBnB, die React Test Utils, oder auch jeweils nur eines dieser. Dadurch lernte man keine klare Struktur kennen.
+Zuerst haben wir uns mit der Materie der Testings auseinandergesetzt. Wir haben uns in Dokumentationen von Jest eingelesen und viele Praxisbeispiele und Tutorials angesehen. Dabei haben wir festgestellt, dass die Vorgehensweise in jedem Tutorial bzw. Praxisbeispiel oder Dokumentation anders ist. Beispielsweise benutzten viele unterschiedliche Tools, wie die Testing Library in React, Enzyme von AirBnB, die React Test Utils, oder auch jeweils nur eines dieser. Dadurch lernte man keine klare Struktur kennen.
 
 Wir begannen unsere Tests damit, die einzelnen Components und deren rendering zu testen, da bei React allgemein der Fokus auf dem Rendering liegt. Wir testeten auch, ob Buttons oder Texte richtig gerendert werden.
 Danach fingen wir gezielt an die Klickfunktionen der Buttons zu testen und ob die dabei ausgelösten Funktionen auch wirklich aufgerufen werden.
