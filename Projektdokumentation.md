@@ -135,6 +135,15 @@ So wurden vor allem Buttons und Funktionen getestet. Der Mehrwert des React Test
 - Refresh-Button
 - Serviceworker
 
+**Ausbaufähigkeit des Projekts**
+- Fehlermeldung anpassen (Falsche Eingabe beispielsweise bei Verwendung von Ä, Ü, Ö/ oder wenn keine API-Calls mehr möglich sind, da das Limit der Aufrufe erreicht wurde)
+- Festes Vergeben von IDs, um Chancen der Doppelung auszuschließen
+- Implementieren des Service-Workers, um eine Speicherung der Domains in der Liste zu ermöglichen
+- Die Compare(key) function ist zwei mal in unserer App vertreten (in list.js und in comparefortesting)
+Lösung hierfür: Diese Funktion aus der seperaten Datei zurück in list.js importieren, wenn die einzelne Datei verwendet werden soll
+- list.js könnte nochmals in kleinere Components unterteilt werden. Unklar dabei ist für uns jedoch, ob es das Problem mit den vielen Funktionen innerhalb eines Components lösen wird
+
+
 ## Feedback
 Eine längere Einarbeitungszeit für Anfänger wäre ganz gut gewesen. 
 So hatte man ständig neue Deadlines und Abgaben und konnte sich nicht richtig auf Verständnis fokussieren.
