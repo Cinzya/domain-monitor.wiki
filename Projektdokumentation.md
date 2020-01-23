@@ -140,8 +140,7 @@ Der Mehrwert des React Testings liegt überwiegend bei dem Rendering. Bei den ei
 - Festes Vergeben von IDs, um Chancen der Doppelung auszuschließen
 - Implementieren des Service-Workers, um eine Speicherung der Domains in der Liste zu ermöglichen
 - Die Compare(key) function ist zwei mal in unserer App vertreten (in list.js und in comparefortesting)
-Lösung hierfür: Diese Funktion aus der seperaten Datei zurück in list.js importieren, wenn die einzelne Datei verwendet werden soll
-- list.js könnte nochmals in kleinere Components unterteilt werden. Unklar dabei ist für uns jedoch, ob es das Problem mit den vielen Funktionen innerhalb eines Components lösen wird
+- list.js könnte nochmals in kleinere Components unterteilt werden. 
 
 
 ## Feedback
